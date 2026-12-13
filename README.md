@@ -5,7 +5,7 @@
 
 <!-- Animated Typing Tagline -->
 <a href="https://sambitsauravji-cmd.github.io/portfolio/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=F4F1EA&center=true&vCenter=true&width=560&lines=Building+clean%2C+fast+%26+thoughtful+web+experiences;Vibe+Coding+%2B+Web+Fundamentals+%3D+Rapid+Shipping;Open+to+Internships+%26+Real-World+Collaborations" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1000&color=F4F1EA&center=true&vCenter=true&width=720&lines=Building+clean%2C+fast+%26+thoughtful+web+experiences;Vibe+Coding+%2B+Web+Fundamentals+%3D+Rapid+Shipping;Open+to+Internships+%26+Real-World+Collaborations" alt="Typing SVG" />
 </a>
 
 <br /><br />
@@ -56,20 +56,4 @@
 
 | Project | What it does | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Swami Omkarananda Website** | Full-stack ashram visitor & admin platform with seat booking, Razorpay payments & RBAC | `FastAPI` `PostgreSQL` `Razorpay` | [Live](https://swamiji-demo.vercel.app) · [Code](https://github.com/sambitsauravji-cmd/swami_omkaranand) |
-| **AetherCast** | Atmospheric weather intelligence app with 60 FPS Canvas particles, forecasts & AQI | `JavaScript` `Canvas` `Open-Meteo` | [Live](https://sambitsauravji-cmd.github.io/weather-app-project/) · [Code](https://github.com/sambitsauravji-cmd/weather-app-project) |
-| **Web Scraper MERN** | Full-stack MERN web scraper with JWT authentication & MongoDB Atlas | `React` `Node.js` `MongoDB` | [Live](https://web-scraper-mern.onrender.com) |
-| **Editorial Portfolio** | Minimalist editorial portfolio showcasing my projects, workflow & learning notes | `HTML` `CSS` `JavaScript` | [Live](https://sambitsauravji-cmd.github.io/portfolio/) · [Code](https://github.com/sambitsauravji-cmd/portfolio) |
-
----
-
-### `04 /` GitHub Analytics
-
-<div align="center">
-
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=sambitsauravji-cmd&show_icons=true&theme=tokyonight&bg_color=0b0b0c&title_color=f4f1ea&text_color=a1a1aa&icon_color=10b981&hide_border=true" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sambitsauravji-cmd&layout=compact&theme=tokyonight&bg_color=0b0b0c&title_color=f4f1ea&text_color=a1a1aa&hide_border=true" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0b0c,50:18181b,100:27272a&height=90&section=footer" width="100%" />
+| **Swami Omkarananda Website** | Full-stack ashram visitor & admin platform with seat booking, Razorpay payments & RBAC | `FastAPI` `PostgreSQL` `Razor
