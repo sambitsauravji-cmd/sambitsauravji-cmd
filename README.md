@@ -21,17 +21,10 @@
 
 ### `01 /` About Me
 
-```ts
-const sambit = {
-  role: ["Student", "Full Stack Developer", "Vibe Coder"],
-  location: "India 🇮🇳",
-  currentlyBuilding: ["Swami Omkarananda Website", "AetherCast", "Editorial Portfolio"],
-  workflow: "Idea -> Vibe Coding -> Clean Code Review -> Live Deploy",
-  openTo: "Internships, Freelance & Collaborations"
-};
-```
-
----
+- 🎓 **Student & Full Stack Developer** from India, focused on building clean, fast, and thoughtful web experiences.
+- ⚡ **Vibe Coder** — combining core web fundamentals with AI-assisted workflows to turn ideas into live products.
+- 🚀 **Currently Building:** Swami Omkarananda Website, AetherCast, and my Editorial Portfolio.
+- 🤝 **Open To:** Internships, Freelance & Real-World Collaborations.
 
 ### `02 /` Tech Stack & Tools
 
