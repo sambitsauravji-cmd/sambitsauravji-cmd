@@ -26,6 +26,8 @@
 - 🚀 **Currently Building:** Swami Omkarananda Website, AetherCast, and my Editorial Portfolio.
 - 🤝 **Open To:** Internships, Freelance & Real-World Collaborations.
 
+---
+
 ### `02 /` Tech Stack & Tools
 
 **Languages**  
